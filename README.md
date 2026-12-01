@@ -7,15 +7,15 @@ Seven years at Deloitte leading a 15-person onshore and offshore team on Fortune
 ### What I build
 
 - **Agentic systems:** the **Presidium agentic framework** runs Machine King Labs: Claude, Codex and local-model agents on several machines, sharing a message bus, a task board, a live log and a custom MCP server, with one human approval queue for anything that ships.
-- **Applied AI products:** a police case-analysis assistant that has to cite every claim, a paid career platform, real-time voice AI, and a self-hosted log platform.
+- **Applied AI products:** a police case-analysis assistant that has to cite every claim, a career platform with Stripe billing, real-time voice AI, and a self-hosted log platform.
 - **Private AI infrastructure:** a home NVIDIA GPU server that gives every agent local language, voice, image and video models through one gateway.
-- **Evaluation first:** Playwright frame-capture rigs, simulation cores with 375+ tests, and golden-file QA gates. If I can't measure it, I don't ship it.
+- **Evaluation first:** Playwright frame-capture rigs, deterministic simulations with replay checks, and golden-file QA gates. If I can't measure it, I don't ship it.
 
 ### Open source
 
 | Project | What it is |
 |---|---|
-| [**LogNog**](https://github.com/taskmasterpeace/lognog) | Self-hosted Splunk alternative: its own query language, ClickHouse, OpenTelemetry intake, alerting, an MCP server. 425 tests, MIT. |
+| [**LogNog**](https://github.com/taskmasterpeace/lognog) | Self-hosted Splunk alternative: its own query language, ClickHouse, OpenTelemetry intake, alerting, an MCP server. 1,100+ tests, MIT, running in production. |
 | [**looper-pack**](https://github.com/taskmasterpeace/looper-pack) | Loop engineering for Claude Code: turn a request into a bounded, self-verifying agent loop. |
 | [**coach-pack**](https://github.com/taskmasterpeace/coach-pack) | A panel of fresh-context subagents that grades your UI, plans and features, then helps you fix and re-grade. |
 | [**dramatis**](https://github.com/taskmasterpeace/dramatis-audiobook-studio) | Local-first, full-cast audiobook studio: manuscript in, finished audiobook out. Apache-2.0. |
